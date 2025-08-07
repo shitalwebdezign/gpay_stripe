@@ -85,7 +85,7 @@ pr.canMakePayment().then(result => {
       elements,
       clientSecret,
       confirmParams: {
-        return_url: `http://www.localhost:3000/payment-success?amount=${amount}`,
+        return_url: `https://gpay-stripe.vercel.app/payment-success?amount=${amount}`,
       },
     });
 
